@@ -1,4 +1,4 @@
-# @appneural/plugin-study
+# @appneural/cli-plugin-study
 
 plugin-study plugin for APPNEURAL CLI
 
